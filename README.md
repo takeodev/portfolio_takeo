@@ -18,10 +18,6 @@
 
 > 🔓 Código aberto para quem quiser ver como o site é feito. Não há cookies, rastreadores nem requisições a terceiros.
 
-<p align="center">
-  <img src="web/og.png" alt="Prévia do portfólio" width="640">
-</p>
-
 ---
 
 ## <span id="sumario"></span> 📘 Sumário
