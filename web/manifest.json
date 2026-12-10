@@ -1,0 +1,36 @@
+{
+    "name": "Takeo Dev",
+    "short_name": "Takeo Dev",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#050816",
+    "theme_color": "#050816",
+    "description": "Portfólio de Takeo, desenvolvedor Full-stack e Flutter.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "lang": "pt-BR"
+}
