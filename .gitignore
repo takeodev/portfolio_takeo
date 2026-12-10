@@ -48,3 +48,6 @@ app.*.map.json
 # Real mail settings (password): never commit
 server/contact.env
 # Hash: a1acd94f9aa84f55e775a45efebc9cc2: 6db3a0d37641ce96c2ccd86fd5c24af0 | bac953e88f6d79514b0b6fc42eb6f3b7: 43a6da8ce435f585b4e067c2b153bc99
+
+# Local assistant skills (mention server access)
+.claude/
