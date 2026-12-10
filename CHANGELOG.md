@@ -10,7 +10,7 @@
 - [Improve] Testes de leitor de tela (TalkBack e VoiceOver) e de navegadores (Firefox e Safari).
 - [Add] Certificados e cursos na linha do tempo, quando houver.
 
-## 1.0.1+2 (em desenvolvimento)
+## 1.0.1+2
 
 - [Add] "**TourGuide**" ("_lib/ui/tour/tour_guide.dart_"): tour guiado de 10 passos, com foco animado, cartão e setas/"_Esc_" do teclado.
 - [Add] "**TourId**" e "**tourKeys**" ("_lib/brain/tour.dart_"): partes da página que o tour destaca.
