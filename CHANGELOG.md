@@ -7,6 +7,8 @@
 - [Add] "**TourId**" e "**tourKeys**" ("_lib/brain/tour.dart_"): partes da página que o tour destaca.
 - [Add] "**TopBar**": botão "_Tour guiado_" (nada é guardado no navegador, o tour só abre quando o visitante pede).
 - [Add] Textos "_tour_*_" em português e inglês e "_test/tour_test.dart_".
+- [Improve] "**TourGuide**": ao terminar, pular ou fechar com "_Esc_", a página volta ao início.
+- [Fix] Nginx: "_Cache-Control: no-cache_" em JS, wasm, HTML e JSON, para o navegador sempre revalidar a versão do site.
 - [Add] "THIRD_PARTY_LICENSES.md": licenças de terceiros (Geist, Font Awesome Free, bandeiras, pacotes) e aviso de conteúdo pessoal.
 - [Improve] "_README.md_": seção "_Licença_" separa o código (MIT) do conteúdo pessoal (direitos reservados).
 - [Improve] Repositório renomeado para "_portfolio_takeo_": link do projeto "_Portfólio_" e do README atualizados.

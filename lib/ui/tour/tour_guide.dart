@@ -65,6 +65,13 @@ class _TourLayerState extends State<_TourLayer> with SingleTickerProviderStateMi
   Rect? _from;
   Rect? _to;
 
+  /// Closes the tour and takes the visitor back to the top of the page.
+  void _finish() {
+    final nav = context.read<SectionController>();
+    widget.onEnd();
+    nav.goTo(0);
+  }
+
   bool get _reduced => MediaQuery.of(context).disableAnimations;
 
   Rect? get _hole {
@@ -177,8 +184,8 @@ class _TourLayerState extends State<_TourLayer> with SingleTickerProviderStateMi
     return BlockSemantics(
       child: CallbackShortcuts(
         bindings: {
-          const SingleActivator(LogicalKeyboardKey.escape): widget.onEnd,
-          const SingleActivator(LogicalKeyboardKey.arrowRight): () => last ? widget.onEnd() : _go(_index + 1),
+          const SingleActivator(LogicalKeyboardKey.escape): _finish,
+          const SingleActivator(LogicalKeyboardKey.arrowRight): () => last ? _finish() : _go(_index + 1),
           const SingleActivator(LogicalKeyboardKey.arrowLeft): () => _go(_index - 1),
         },
         child: FocusScope(
@@ -211,9 +218,9 @@ class _TourLayerState extends State<_TourLayer> with SingleTickerProviderStateMi
                         count: '${_index + 1} ${aL.tour_of} ${_steps.length}',
                         first: _index == 0,
                         last: last,
-                        onNext: last ? widget.onEnd : () => _go(_index + 1),
+                        onNext: last ? _finish : () => _go(_index + 1),
                         onPrev: () => _go(_index - 1),
-                        onSkip: widget.onEnd,
+                        onSkip: _finish,
                         labels: (aL.tour_skip, aL.tour_prev, last ? aL.tour_done : aL.tour_next),
                       ),
                     ),
