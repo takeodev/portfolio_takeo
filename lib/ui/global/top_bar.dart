@@ -1,6 +1,8 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/ui/tour/tour_guide.dart';
+import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
 import 'package:portfolio_takeo/brain/section_controller.dart';
 import 'package:portfolio_takeo/brain/theme_controller.dart';
@@ -45,6 +47,7 @@ class TopBar extends StatelessWidget {
               children: [
                 if (!wide)
                   IconButton(
+                    key: tourKeys[TourId.menu],
                     tooltip: aL.menu_open,
                     onPressed: onMenu,
                     icon: Icon(Icons.menu_rounded, color: AppColors.textPrimary),
@@ -67,6 +70,7 @@ class TopBar extends StatelessWidget {
                     child: FittedBox(
                       fit: BoxFit.scaleDown,
                       child: Row(
+                        key: tourKeys[TourId.menu],
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           NaviButton(text: aL.home, section: 0),
@@ -80,9 +84,42 @@ class TopBar extends StatelessWidget {
                   )
                 else
                   const Spacer(),
-                const AppLocalizationsButton(),
-                const _ThemeToggle(),
+                KeyedSubtree(key: tourKeys[TourId.language], child: const AppLocalizationsButton()),
+                const _TourButton(),
+                KeyedSubtree(key: tourKeys[TourId.theme], child: const _ThemeToggle()),
               ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Starts the guided tour.
+class _TourButton extends StatelessWidget {
+  const _TourButton();
+
+  @override
+  Widget build(BuildContext context) {
+    final label = AppLocalizations.of(context)!.tour_button;
+    return Padding(
+      padding: EdgeInsets.only(left: context.mix(1)),
+      child: Tooltip(
+        message: label,
+        excludeFromSemantics: true,
+        child: Semantics(
+          button: true,
+          label: label,
+          excludeSemantics: true,
+          child: InkWell(
+            customBorder: const CircleBorder(),
+            onTap: () => TourGuide.start(context),
+            child: Container(
+              width: 48,
+              height: 48,
+              decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.borderStrong)),
+              child: Icon(Icons.explore_outlined, color: AppColors.textPrimary, size: 24),
             ),
           ),
         ),

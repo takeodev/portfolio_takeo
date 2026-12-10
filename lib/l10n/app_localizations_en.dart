@@ -32,6 +32,84 @@ class AppLocalizationsEn extends AppLocalizations {
   String get menu_open => 'Open menu';
 
   @override
+  String get tour_button => 'Guided tour';
+
+  @override
+  String get tour_skip => 'Skip';
+
+  @override
+  String get tour_prev => 'Back';
+
+  @override
+  String get tour_next => 'Next';
+
+  @override
+  String get tour_done => 'Finish';
+
+  @override
+  String get tour_of => 'of';
+
+  @override
+  String get tour_welcome_title => 'Welcome to my portfolio';
+
+  @override
+  String get tour_welcome_text => 'A quick tour, about 30 seconds, shows what is here. Use the buttons or the arrow keys; Esc closes it.';
+
+  @override
+  String get tour_menu_title => 'Navigation';
+
+  @override
+  String get tour_menu_text => 'Jump straight to any section: technologies, projects, experience and contact.';
+
+  @override
+  String get tour_language_title => 'Language';
+
+  @override
+  String get tour_language_text => 'Portuguese or English, whenever you want.';
+
+  @override
+  String get tour_theme_title => 'Light or dark theme';
+
+  @override
+  String get tour_theme_text => 'It follows your system, and this button switches it. Nothing is stored in your browser.';
+
+  @override
+  String get tour_resume_title => 'Résumé';
+
+  @override
+  String get tour_resume_text => 'Download the PDF in the chosen language, or visit LinkedIn.';
+
+  @override
+  String get tour_skills_title => 'Technologies';
+
+  @override
+  String get tour_skills_text => 'What I use every day, from Flutter to the back end and infrastructure.';
+
+  @override
+  String get tour_projects_title => 'Projects';
+
+  @override
+  String get tour_projects_text => 'Products I maintain and packages I published, with open code when there is any.';
+
+  @override
+  String get tour_experience_title => 'Experience';
+
+  @override
+  String get tour_experience_text => 'A short timeline. The full résumé is one click away.';
+
+  @override
+  String get tour_contact_title => 'Contact';
+
+  @override
+  String get tour_contact_text => 'Send a message here: it goes straight to my e-mail.';
+
+  @override
+  String get tour_whatsapp_title => 'WhatsApp';
+
+  @override
+  String get tour_whatsapp_text => 'Prefer to talk? Message me any time.';
+
+  @override
   String get home => 'Home';
 
   @override

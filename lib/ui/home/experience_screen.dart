@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/widgets/brand_icon.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
 import 'package:portfolio_takeo/brain/functions.dart';
@@ -26,7 +27,7 @@ class ExperienceScreen extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        SectionTitle(label: aL.experience, title: aL.experience_title),
+        SectionTitle(key: tourKeys[TourId.experience], label: aL.experience, title: aL.experience_title),
         ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 900),
           child: Padding(

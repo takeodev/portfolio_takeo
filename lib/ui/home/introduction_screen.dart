@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
 import 'package:portfolio_takeo/brain/functions.dart';
 import 'package:portfolio_takeo/brain/section_controller.dart';
@@ -78,6 +79,7 @@ class IntroductionScreen extends StatelessWidget {
                     onTap: () => context.read<SectionController>().goTo(2),
                   ),
                   AppButton(
+                    key: tourKeys[TourId.resume],
                     primary: false,
                     text: aL.download_resume,
                     icon: Icon(Icons.download_rounded, color: AppColors.textSecondary, size: context.icon(4.5)),

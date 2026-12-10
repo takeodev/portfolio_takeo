@@ -32,6 +32,84 @@ class AppLocalizationsPt extends AppLocalizations {
   String get menu_open => 'Abrir menu';
 
   @override
+  String get tour_button => 'Tour guiado';
+
+  @override
+  String get tour_skip => 'Pular';
+
+  @override
+  String get tour_prev => 'Anterior';
+
+  @override
+  String get tour_next => 'Próximo';
+
+  @override
+  String get tour_done => 'Concluir';
+
+  @override
+  String get tour_of => 'de';
+
+  @override
+  String get tour_welcome_title => 'Bem-vindo ao meu portfólio';
+
+  @override
+  String get tour_welcome_text => 'Um tour rápido, de uns 30 segundos, mostra o que há aqui. Use os botões ou as setas do teclado; Esc encerra.';
+
+  @override
+  String get tour_menu_title => 'Navegação';
+
+  @override
+  String get tour_menu_text => 'Vá direto para qualquer seção: tecnologias, projetos, experiência e contato.';
+
+  @override
+  String get tour_language_title => 'Idioma';
+
+  @override
+  String get tour_language_text => 'Português ou inglês, quando quiser.';
+
+  @override
+  String get tour_theme_title => 'Tema claro ou escuro';
+
+  @override
+  String get tour_theme_text => 'Segue o seu sistema, e este botão alterna. Nada é guardado no seu navegador.';
+
+  @override
+  String get tour_resume_title => 'Currículo';
+
+  @override
+  String get tour_resume_text => 'Baixe o PDF no idioma escolhido, ou veja o LinkedIn.';
+
+  @override
+  String get tour_skills_title => 'Tecnologias';
+
+  @override
+  String get tour_skills_text => 'O que uso no dia a dia, do Flutter ao back-end e à infraestrutura.';
+
+  @override
+  String get tour_projects_title => 'Projetos';
+
+  @override
+  String get tour_projects_text => 'Produtos que mantenho e pacotes que publiquei, com o código aberto quando existe.';
+
+  @override
+  String get tour_experience_title => 'Experiência';
+
+  @override
+  String get tour_experience_text => 'Uma linha do tempo curta. O currículo completo está a um clique.';
+
+  @override
+  String get tour_contact_title => 'Contato';
+
+  @override
+  String get tour_contact_text => 'Envie uma mensagem por aqui: ela chega direto no meu e-mail.';
+
+  @override
+  String get tour_whatsapp_title => 'WhatsApp';
+
+  @override
+  String get tour_whatsapp_text => 'Prefere conversar? Fale comigo a qualquer momento.';
+
+  @override
   String get home => 'Início';
 
   @override

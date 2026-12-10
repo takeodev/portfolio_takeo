@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
 import 'package:portfolio_takeo/widgets/section_title.dart';
 import 'package:portfolio_takeo/widgets/skill_card.dart';
@@ -39,7 +40,7 @@ class SkillsScreen extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        SectionTitle(label: aL.skills, title: aL.skills_title),
+        SectionTitle(key: tourKeys[TourId.skills], label: aL.skills, title: aL.skills_title),
         LayoutBuilder(
           builder: (context, c) {
             final cols = c.maxWidth >= 900 ? 2 : 1;

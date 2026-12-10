@@ -1,6 +1,7 @@
 import 'dart:ui' show SemanticsRole;
 import 'package:flutter/rendering.dart' show RenderAbstractViewport, ScrollCacheExtent;
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/widgets/brand_icon.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
 import 'package:portfolio_takeo/brain/functions.dart';
@@ -81,6 +82,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       drawer: CustomDrawer(),
       floatingActionButton: SizedBox(
+        key: tourKeys[TourId.whatsapp],
         width: 60,
         height: 60,
         child: FloatingActionButton(

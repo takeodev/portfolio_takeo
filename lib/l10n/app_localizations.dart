@@ -137,6 +137,162 @@ abstract class AppLocalizations {
   /// **'Open menu'**
   String get menu_open;
 
+  /// No description provided for @tour_button.
+  ///
+  /// In en, this message translates to:
+  /// **'Guided tour'**
+  String get tour_button;
+
+  /// No description provided for @tour_skip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get tour_skip;
+
+  /// No description provided for @tour_prev.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get tour_prev;
+
+  /// No description provided for @tour_next.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get tour_next;
+
+  /// No description provided for @tour_done.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish'**
+  String get tour_done;
+
+  /// No description provided for @tour_of.
+  ///
+  /// In en, this message translates to:
+  /// **'of'**
+  String get tour_of;
+
+  /// No description provided for @tour_welcome_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome to my portfolio'**
+  String get tour_welcome_title;
+
+  /// No description provided for @tour_welcome_text.
+  ///
+  /// In en, this message translates to:
+  /// **'A quick tour, about 30 seconds, shows what is here. Use the buttons or the arrow keys; Esc closes it.'**
+  String get tour_welcome_text;
+
+  /// No description provided for @tour_menu_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Navigation'**
+  String get tour_menu_title;
+
+  /// No description provided for @tour_menu_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Jump straight to any section: technologies, projects, experience and contact.'**
+  String get tour_menu_text;
+
+  /// No description provided for @tour_language_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get tour_language_title;
+
+  /// No description provided for @tour_language_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Portuguese or English, whenever you want.'**
+  String get tour_language_text;
+
+  /// No description provided for @tour_theme_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Light or dark theme'**
+  String get tour_theme_title;
+
+  /// No description provided for @tour_theme_text.
+  ///
+  /// In en, this message translates to:
+  /// **'It follows your system, and this button switches it. Nothing is stored in your browser.'**
+  String get tour_theme_text;
+
+  /// No description provided for @tour_resume_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Résumé'**
+  String get tour_resume_title;
+
+  /// No description provided for @tour_resume_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Download the PDF in the chosen language, or visit LinkedIn.'**
+  String get tour_resume_text;
+
+  /// No description provided for @tour_skills_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Technologies'**
+  String get tour_skills_title;
+
+  /// No description provided for @tour_skills_text.
+  ///
+  /// In en, this message translates to:
+  /// **'What I use every day, from Flutter to the back end and infrastructure.'**
+  String get tour_skills_text;
+
+  /// No description provided for @tour_projects_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Projects'**
+  String get tour_projects_title;
+
+  /// No description provided for @tour_projects_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Products I maintain and packages I published, with open code when there is any.'**
+  String get tour_projects_text;
+
+  /// No description provided for @tour_experience_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Experience'**
+  String get tour_experience_title;
+
+  /// No description provided for @tour_experience_text.
+  ///
+  /// In en, this message translates to:
+  /// **'A short timeline. The full résumé is one click away.'**
+  String get tour_experience_text;
+
+  /// No description provided for @tour_contact_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact'**
+  String get tour_contact_title;
+
+  /// No description provided for @tour_contact_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Send a message here: it goes straight to my e-mail.'**
+  String get tour_contact_text;
+
+  /// No description provided for @tour_whatsapp_title.
+  ///
+  /// In en, this message translates to:
+  /// **'WhatsApp'**
+  String get tour_whatsapp_title;
+
+  /// No description provided for @tour_whatsapp_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Prefer to talk? Message me any time.'**
+  String get tour_whatsapp_text;
+
   /// No description provided for @home.
   ///
   /// In en, this message translates to:

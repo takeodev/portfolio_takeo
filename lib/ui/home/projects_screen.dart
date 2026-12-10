@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
 import 'package:portfolio_takeo/model/project_model.dart';
 import 'package:portfolio_takeo/widgets/project_card.dart';
@@ -18,7 +19,7 @@ class ProjectsScreen extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        SectionTitle(label: aL.projects, title: aL.projects_title),
+        SectionTitle(key: tourKeys[TourId.projects], label: aL.projects, title: aL.projects_title),
         LayoutBuilder(
           builder: (context, c) {
             final cols = c.maxWidth >= 1000 ? 3 : (c.maxWidth >= 640 ? 2 : 1);
