@@ -1,6 +1,15 @@
 <!-- Hash: 6486f78bf8412240c6e10e7c4027919d: 8e171bda1389bf6a88fbb32757b77fff | e3fe6d057f44794ab6098de4ada86d80: 4f6a086bc020299bc1605cd6b8ac1cde -->
 # Changelog Portfolio Takeo
 
+## Alterações Futuras
+
+- [Add] Galeria de capturas de tela nos cards dos projetos (sem dados reais de clientes).
+- [Add] Mensagem no console do navegador com o link do GitHub e o contato.
+- [Improve] Anel de foco do teclado mais visível em botões, links e campos.
+- [Add] Botão "Ouvir esta página" com as vozes do próprio aparelho, sem enviar dados a terceiros.
+- [Improve] Testes de leitor de tela (TalkBack e VoiceOver) e de navegadores (Firefox e Safari).
+- [Add] Certificados e cursos na linha do tempo, quando houver.
+
 ## 1.0.1+2 (em desenvolvimento)
 
 - [Add] "**TourGuide**" ("_lib/ui/tour/tour_guide.dart_"): tour guiado de 10 passos, com foco animado, cartão e setas/"_Esc_" do teclado.
