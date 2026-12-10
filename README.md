@@ -140,13 +140,15 @@ web/          index.html, ícones e páginas da política de privacidade
 
 ## <span id="8-licenca"></span> ⚖️ Licença
 
-MIT © 2026 **Fernando Takeo Miyaji**
+O **código** é MIT © 2026 **Fernando Takeo Miyaji** ([LICENSE](LICENSE)).
+O **conteúdo pessoal** (foto, textos, currículo, logotipo "FTM Takeo" e identidade visual) tem todos os direitos reservados.
+Fontes, ícones e bandeiras de terceiros estão em [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ---
 
 ## <span id="9-contribuicao"></span> ⭐ Contribuições
 
 Sugestões e Pull Requests são sempre Bem Vindos!
-Se gostou do projeto, considere dar uma estrela no **[GitHub](https://github.com/takeodev/portfolio)**.
+Se gostou do projeto, considere dar uma estrela no **[GitHub](https://github.com/takeodev/portfolio_takeo)**.
 
 <!-- Hash: a1acd94f9aa84f55e775a45efebc9cc2: 6db3a0d37641ce96c2ccd86fd5c24af0 | bac953e88f6d79514b0b6fc42eb6f3b7: 43a6da8ce435f585b4e067c2b153bc99 -->

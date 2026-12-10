@@ -96,7 +96,7 @@ final List<Project> projectList = [
     tags: ['Flutter Web', 'Responsive', 'PHP', 'LGPD'],
     description: (aL) => aL.p_portfolio,
     highlights: (aL) => aL.hl_portfolio,
-    link: 'https://github.com/takeodev/portfolio',
+    link: 'https://github.com/takeodev/portfolio_takeo',
     linkLabel: (aL) => aL.open_github,
   ),
 ];

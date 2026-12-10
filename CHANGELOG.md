@@ -1,6 +1,13 @@
 <!-- Hash: 6486f78bf8412240c6e10e7c4027919d: 8e171bda1389bf6a88fbb32757b77fff | e3fe6d057f44794ab6098de4ada86d80: 4f6a086bc020299bc1605cd6b8ac1cde -->
 # Changelog Portfolio Takeo
 
+## 1.0.1+2 (em desenvolvimento)
+
+- [Add] "THIRD_PARTY_LICENSES.md": licenças de terceiros (Geist, Font Awesome Free, bandeiras, pacotes) e aviso de conteúdo pessoal.
+- [Improve] "_README.md_": seção "_Licença_" separa o código (MIT) do conteúdo pessoal (direitos reservados).
+- [Improve] Repositório renomeado para "_portfolio_takeo_": link do projeto "_Portfólio_" e do README atualizados.
+- [Remove] "_assets/icons_" e 252 bandeiras sem uso ("_assets/flags_"), todas de terceiros e fora do site.
+
 ## 1.0.0+1
 
 - [Add] Seções "**IntroductionScreen**", "**SkillsScreen**", "**ProjectsScreen**", "**ExperienceScreen**" e "**ContactScreen**" (pt/en).
