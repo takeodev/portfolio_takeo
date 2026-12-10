@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
 import 'package:portfolio_takeo/widgets/section_title.dart';
 import 'package:portfolio_takeo/widgets/skill_card.dart';
@@ -14,26 +13,26 @@ class SkillsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final aL = AppLocalizations.of(context)!;
     // The first item of each group is the core technology (highlighted).
-    final groups = <(FaIconData, String, String, List<String>)>[
+    final groups = <(IconData, String, String, List<String>)>[
       (
-        FontAwesomeIcons.mobileScreenButton,
+        Icons.smartphone,
         aL.skill_mobile,
         aL.skill_mobile_sub,
         ['Flutter', 'Dart', 'Android', 'Kotlin', 'Provider', 'Responsive design', 'Accessibility'],
       ),
       (
-        FontAwesomeIcons.server,
+        Icons.dns,
         aL.skill_backend,
         aL.skill_backend_sub,
         ['Laravel', 'PHP', 'REST APIs', 'MariaDB / MySQL', 'SQL Server', 'Oracle', 'PostgreSQL', 'Delphi'],
       ),
       (
-        FontAwesomeIcons.creditCard,
+        Icons.credit_card,
         aL.skill_payments,
         aL.skill_payments_sub,
         ['PagSeguro Smart POS', 'NFC-e / NF-e', 'SEFAZ', 'Billing', 'Self-checkout'],
       ),
-      (FontAwesomeIcons.terminal, aL.skill_infra, aL.skill_infra_sub, ['Linux', 'Nginx', 'Git', 'CI / deploy scripts', 'Postman']),
+      (Icons.terminal, aL.skill_infra, aL.skill_infra_sub, ['Linux', 'Nginx', 'Git', 'CI / deploy scripts', 'Postman']),
     ];
     final gap = context.mix(1.8);
 

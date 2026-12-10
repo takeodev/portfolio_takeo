@@ -128,7 +128,7 @@ web/          index.html, ícones e páginas da política de privacidade
 
 <p align="center">
   <a href="https://www.takeodev.com/">
-    <img src="assets/images/profile.png" width="120" height="120" alt="Foto de Perfil">
+    <img src="assets/images/profile.webp" width="120" height="120" alt="Foto de Perfil">
   </a>
   <br>
   <b>Fernando Takeo Miyaji</b>

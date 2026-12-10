@@ -6,10 +6,9 @@ O código deste repositório é MIT (veja [LICENSE](LICENSE)). Os itens abaixo s
 | Item | Uso | Autor | Licença |
 |------|-----|-------|---------|
 | Fonte [Geist](https://vercel.com/font) | Todo o texto do site | Vercel, com basement.studio | SIL Open Font License 1.1 ([fonts/Geist-OFL.txt](fonts/Geist-OFL.txt)) |
-| [Font Awesome Free](https://fontawesome.com/license/free) (ícones) | Ícones dos projetos e das tecnologias | Fonticons, Inc. | Ícones: CC BY 4.0 · Fontes: OFL 1.1 · Código: MIT |
-| Logotipos de marcas (GitHub, LinkedIn, WhatsApp) | Somente nos links para os meus perfis, desenhados a partir do Font Awesome Free | Font Awesome / marcas dos respectivos donos | CC BY 4.0 (desenho); a marca pertence a cada empresa |
+| Logotipos de marcas (GitHub, LinkedIn, WhatsApp) | Somente nos links para os meus perfis. Desenhos do [Font Awesome Free](https://fontawesome.com/license/free), da Fonticons, Inc. | Font Awesome / marcas dos respectivos donos | CC BY 4.0 (desenho); a marca pertence a cada empresa |
 | Bandeiras do Brasil e dos EUA (`assets/flags`) | Botão de idioma | [country-flags](https://github.com/hampusborgos/country-flags) | Domínio público |
-| Pacotes Dart/Flutter (Flutter, Provider, flutter_svg, http, responsive_pro...) | Aplicativo | Veja cada pacote em [pub.dev](https://pub.dev) | BSD-3-Clause ou MIT (o Flutter mostra a lista completa em tempo de execução) |
+| Pacotes Dart/Flutter (Flutter, Provider, flutter_svg, http, responsive_pro...) e ícones Material do Flutter | Aplicativo | Veja cada pacote em [pub.dev](https://pub.dev) | BSD-3-Clause ou MIT (o Flutter mostra a lista completa em tempo de execução) |
 
 Os nomes e logotipos de GitHub, LinkedIn e WhatsApp são marcas dos seus donos e aparecem apenas para levar ao meu perfil em cada serviço.
 Não há relação de patrocínio ou parceria.

@@ -24,7 +24,7 @@ class IntroSplash extends StatefulWidget {
 }
 
 class _IntroSplashState extends State<IntroSplash> with SingleTickerProviderStateMixin {
-  static const _total = Duration(milliseconds: 2800);
+  static const _total = Duration(milliseconds: 3000);
   late final AnimationController _c = AnimationController(vsync: this, duration: _total);
   bool _show = !IntroSplash._played;
 

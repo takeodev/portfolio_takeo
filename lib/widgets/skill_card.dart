@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:portfolio_takeo/theme/app_theme.dart';
 import 'package:portfolio_takeo/widgets/tag_chip.dart';
 import 'package:responsive_pro/responsive_pro.dart';
@@ -10,7 +9,7 @@ import 'package:responsive_pro/responsive_pro.dart';
 /// The first item is the core one and is shown highlighted.
 class SkillCard extends StatefulWidget {
   const SkillCard({super.key, required this.icon, required this.title, required this.subtitle, required this.items, this.text});
-  final FaIconData icon;
+  final IconData icon;
   final String title;
   final String subtitle;
   final List<String> items;
@@ -76,7 +75,7 @@ class _SkillCardState extends State<SkillCard> {
                     child: ShaderMask(
                       blendMode: BlendMode.srcIn,
                       shaderCallback: (b) => AppGradients.brand.createShader(b),
-                      child: FaIcon(
+                      child: Icon(
                         widget.icon,
                         size: context.icon(22),
                         color: Colors.white.withValues(alpha: hover ? 0.14 : 0.07),
@@ -97,7 +96,7 @@ class _SkillCardState extends State<SkillCard> {
                                 borderRadius: BorderRadius.circular(AppRadius.md),
                                 boxShadow: AppShadows.glow(AppColors.primary, strength: hover ? 0.55 : 0.3),
                               ),
-                              child: FaIcon(widget.icon, color: Colors.white, size: context.icon(5)),
+                              child: Icon(widget.icon, color: Colors.white, size: context.icon(5)),
                             ),
                             SizedBox(width: context.mix(1.4)),
                             Expanded(

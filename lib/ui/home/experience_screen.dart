@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:portfolio_takeo/widgets/brand_icon.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
 import 'package:portfolio_takeo/brain/functions.dart';
@@ -33,7 +32,7 @@ class ExperienceScreen extends StatelessWidget {
           child: Padding(
             padding: EdgeInsets.only(bottom: context.mix(3)),
             child: SkillCard(
-              icon: FontAwesomeIcons.lightbulb,
+              icon: Icons.lightbulb_outline,
               title: aL.exp_story_label,
               subtitle: aL.exp_story_sub,
               text: aL.exp_story,

@@ -6,8 +6,13 @@
 - [Add] "THIRD_PARTY_LICENSES.md": licenças de terceiros (Geist, Font Awesome Free, bandeiras, pacotes) e aviso de conteúdo pessoal.
 - [Improve] "_README.md_": seção "_Licença_" separa o código (MIT) do conteúdo pessoal (direitos reservados).
 - [Improve] Repositório renomeado para "_portfolio_takeo_": link do projeto "_Portfólio_" e do README atualizados.
-- [Improve] "**index.html**": marca de carregamento parada com linha de progresso ("~~_pulsando_~~"), sem animação em "_reduzir movimento_".
+- [Remove] "**index.html**": marca de carregamento (ficam só o fundo e a abertura do logotipo).
 - [Improve] Nginx: "_gzip_" para JS, "_wasm_", JSON, SVG e fontes (_main.dart.js_ 3,2 => 0,95 MB; _canvaskit.wasm_ 7,3 => 2,9 MB).
+- [Improve] "**IntroSplash**": duração de "~~_2,8 s_~~" => "_3 s_".
+- [Improve] Nginx: cache de "_7 dias_" para imagens e ícones e "_30 dias_" para fontes.
+- [Improve] "_profile.png_" (1,2 MB) => "_profile.webp_" (640 px).
+- [Improve] "_logo.webp_" (140 KB) reduzido para 1100 px, o dobro do maior tamanho exibido.
+- [Remove] Pacote "_font_awesome_flutter_" (3 fontes): ícones passam a ser "_Material Icons_".
 - [Improve] "**showToast**" (lib/widgets/toast.dart): aviso curto de cópia, no lugar do "~~_AnimatedToast_~~" com fila.
 - [Remove] "**showMessage**" (sem uso) de "lib/brain/functions.dart".
 - [Remove] "_assets/icons_" e 252 bandeiras sem uso ("_assets/flags_"), todas de terceiros e fora do site.

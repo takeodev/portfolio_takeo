@@ -1,4 +1,4 @@
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+import 'package:flutter/material.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
 
 // Hash: 6486f78bf8412240c6e10e7c4027919d: 8e171bda1389bf6a88fbb32757b77fff | e3fe6d057f44794ab6098de4ada86d80: 4f6a086bc020299bc1605cd6b8ac1cde
@@ -20,7 +20,7 @@ class Project {
   });
 
   final String name;
-  final FaIconData icon;
+  final IconData icon;
   final bool isPackage;
 
   /// Shows the "open source" tag instead of "commercial product" (for non-package projects such as this site).
@@ -38,7 +38,7 @@ class Project {
 final List<Project> projectList = [
   Project(
     name: 'Poupa Checkout',
-    icon: FontAwesomeIcons.cashRegister,
+    icon: Icons.point_of_sale,
     isPackage: false,
     status: ProjectStatus.production,
     tags: ['Flutter', 'Smart POS', 'PagSeguro', 'Laravel API', 'MariaDB'],
@@ -47,7 +47,7 @@ final List<Project> projectList = [
   ),
   Project(
     name: 'Poupa Preço',
-    icon: FontAwesomeIcons.chartLine,
+    icon: Icons.show_chart,
     isPackage: false,
     status: ProjectStatus.production,
     tags: ['Flutter', 'Android', 'Web', 'Laravel API', 'MariaDB'],
@@ -56,7 +56,7 @@ final List<Project> projectList = [
   ),
   Project(
     name: 'Bridge Fiscal',
-    icon: FontAwesomeIcons.fileInvoice,
+    icon: Icons.receipt_long,
     isPackage: false,
     status: ProjectStatus.development,
     tags: ['Laravel', 'MariaDB', 'NFC-e / NF-e', 'SEFAZ', 'REST API'],
@@ -67,7 +67,7 @@ final List<Project> projectList = [
   ),
   Project(
     name: 'responsive_pro',
-    icon: FontAwesomeIcons.expand,
+    icon: Icons.open_in_full,
     isPackage: true,
     status: ProjectStatus.published,
     tags: ['Flutter', 'Dart', 'Responsive', 'Accessibility'],
@@ -78,7 +78,7 @@ final List<Project> projectList = [
   ),
   Project(
     name: 'pagseguro_smart',
-    icon: FontAwesomeIcons.creditCard,
+    icon: Icons.credit_card,
     isPackage: true,
     status: ProjectStatus.published,
     tags: ['Flutter', 'Android', 'Kotlin', 'PagSeguro', 'Smart POS'],
@@ -89,7 +89,7 @@ final List<Project> projectList = [
   ),
   Project(
     name: 'Portfólio',
-    icon: FontAwesomeIcons.code,
+    icon: Icons.code,
     isPackage: false,
     openSource: true,
     status: ProjectStatus.production,

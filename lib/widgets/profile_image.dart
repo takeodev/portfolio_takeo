@@ -27,7 +27,7 @@ class ProfileImage extends StatelessWidget {
           ),
           child: ClipRRect(
             borderRadius: BorderRadius.circular(AppRadius.lg + 4),
-            child: Image.asset('assets/images/profile.png', fit: BoxFit.cover, semanticLabel: AppLocalizations.of(context)?.profile_alt),
+            child: Image.asset('assets/images/profile.webp', fit: BoxFit.cover, semanticLabel: AppLocalizations.of(context)?.profile_alt),
           ),
         ),
       ),

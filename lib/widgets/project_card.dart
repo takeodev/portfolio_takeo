@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:portfolio_takeo/brain/functions.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
 import 'package:portfolio_takeo/model/project_model.dart';
@@ -39,7 +38,7 @@ class ProjectCard extends StatelessWidget {
                 ShaderMask(
                   blendMode: BlendMode.srcIn,
                   shaderCallback: (b) => AppGradients.brand.createShader(b),
-                  child: FaIcon(p.icon, color: Colors.white, size: context.icon(6)),
+                  child: Icon(p.icon, color: Colors.white, size: context.icon(6)),
                 ),
                 SizedBox(width: context.mix(1.2)),
                 Expanded(child: Text(p.name, style: context.text.h2)),
