@@ -110,6 +110,33 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tour_whatsapp_text => 'Prefer to talk? Message me any time.';
 
   @override
+  String get palette_button => 'Search commands (Ctrl+K)';
+
+  @override
+  String get palette_hint => 'Type a section or action…';
+
+  @override
+  String get palette_empty => 'Nothing found.';
+
+  @override
+  String get palette_keys => '↑ ↓ navigate · Enter open · Esc close';
+
+  @override
+  String get palette_go => 'Go to';
+
+  @override
+  String get palette_actions => 'Action';
+
+  @override
+  String get palette_links => 'Link';
+
+  @override
+  String get palette_email => 'Send e-mail';
+
+  @override
+  String get palette_source => 'View this site\'s source code';
+
+  @override
   String get home => 'Home';
 
   @override
@@ -128,7 +155,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get download_resume => 'Download Resume';
 
   @override
-  String get whatsapp_message => 'Hi *Takeo*! How are you?\nI found you via Portfolio (`https://takeodev.com/`)!\nDo you have a few minutes to talk?';
+  String get whatsapp_message =>
+      'Hi *Takeo*! How are you?\nI found you via Portfolio (`https://takeodev.com/`)!\nDo you have a few minutes to talk?';
 
   @override
   String get skills => 'Skills';
@@ -194,19 +222,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get copied => 'Copied to clipboard!';
 
   @override
-  String get p_checkout => 'Self-checkout app for Smart POS terminals (PagSeguro Moderninha Smart2). Customers scan products, pick a payment method and pay on their own in unattended condominium mini-markets. Built for modest hardware: no heavy animations and large touch targets.';
+  String get p_checkout =>
+      'Self-checkout app for Smart POS terminals (PagSeguro Moderninha Smart2). Customers scan products, pick a payment method and pay on their own in unattended condominium mini-markets. Built for modest hardware: no heavy animations and large touch targets.';
 
   @override
-  String get p_preco => 'Admin panel and offers tabloid for stores with POS: products, prices, stock, tax data, users, companies, stores, payments and reports. Runs on Android and Web, backed by a Laravel API and MariaDB.';
+  String get p_preco =>
+      'Admin panel and offers tabloid for stores with POS: products, prices, stock, tax data, users, companies, stores, payments and reports. Runs on Android and Web, backed by a Laravel API and MariaDB.';
 
   @override
-  String get p_bridge => 'SaaS that issues NFC-e and NF-e through SEFAZ for merchants, with its own panel, a REST API documented in three languages, atomic tax numbering, offline contingency, plan-based billing and interactive dashboards.';
+  String get p_bridge =>
+      'SaaS that issues NFC-e and NF-e through SEFAZ for merchants, with its own panel, a REST API documented in three languages, atomic tax numbering, offline contingency, plan-based billing and interactive dashboards.';
 
   @override
-  String get p_responsive => '100% Dart Flutter plugin for responsiveness: screen-proportional sizes, accessibility-aware font scaling and automatic layout adaptation on Android, iOS, Web and Desktop. Used in all my apps.';
+  String get p_responsive =>
+      '100% Dart Flutter plugin for responsiveness: screen-proportional sizes, accessibility-aware font scaling and automatic layout adaptation on Android, iOS, Web and Desktop. Used in all my apps.';
 
   @override
-  String get p_pagseguro => 'Unofficial Flutter plugin for PagSeguro\'s PlugPagServiceWrapper: payments, refunds, receipts, installments and Smart terminal events on Android. The foundation of Poupa Checkout.';
+  String get p_pagseguro =>
+      'Unofficial Flutter plugin for PagSeguro\'s PlugPagServiceWrapper: payments, refunds, receipts, installments and Smart terminal events on Android. The foundation of Poupa Checkout.';
 
   @override
   String get view_projects => 'View projects';
@@ -215,13 +248,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hl_checkout => 'Serves stores with no staff|Barcode scanning and payment on the terminal itself|Built for simple hardware';
 
   @override
-  String get hl_preco => 'Products, prices, stock and tabloid in one panel|Tax data and reports per store|Android and Web from a single codebase';
+  String get hl_preco =>
+      'Products, prices, stock and tabloid in one panel|Tax data and reports per store|Android and Web from a single codebase';
 
   @override
   String get hl_bridge => 'NFC-e issuing through SEFAZ|No duplicate tax numbers, with offline contingency|API documented in 3 languages';
 
   @override
-  String get hl_responsive => 'Screen-proportional sizes and font scaling|Honors the system font size (accessibility)|Android, iOS, Web and Desktop';
+  String get hl_responsive =>
+      'Screen-proportional sizes and font scaling|Honors the system font size (accessibility)|Android, iOS, Web and Desktop';
 
   @override
   String get hl_pagseguro => 'Payments, refunds and receipts on the terminal|Installments and terminal events|Tested on real card machines';
@@ -326,7 +361,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exp1_company => 'Visual Mix Tecnologia para o Varejo';
 
   @override
-  String get exp1_text => 'Large-scale retail point of sale: payments (TEF), tax rules, integrations and peripherals. Modernizing legacy systems from Delphi 6 to Delphi 13.';
+  String get exp1_text =>
+      'Large-scale retail point of sale: payments (TEF), tax rules, integrations and peripherals. Modernizing legacy systems from Delphi 6 to Delphi 13.';
 
   @override
   String get exp2_period => '2024 – 2026';
@@ -338,7 +374,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exp2_company => 'Independent projects';
 
   @override
-  String get exp2_text => 'Built Poupa Preço, Poupa Checkout and Bridge Fiscal: Flutter apps, Laravel APIs and PagSeguro Smart POS integration.';
+  String get exp2_text =>
+      'Built Poupa Preço, Poupa Checkout and Bridge Fiscal: Flutter apps, Laravel APIs and PagSeguro Smart POS integration.';
 
   @override
   String get exp3_period => '2017 – 2024';
@@ -350,7 +387,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exp3_company => 'Peralta Distribuidora de Alimentos';
 
   @override
-  String get exp3_text => 'Flutter apps, Laravel APIs, web and Delphi desktop systems, and SQL Server and Oracle administration. I started in infrastructure and support.';
+  String get exp3_text =>
+      'Flutter apps, Laravel APIs, web and Delphi desktop systems, and SQL Server and Oracle administration. I started in infrastructure and support.';
 
   @override
   String get exp4_period => '2013 – 2016';
@@ -383,7 +421,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exp_tag_automation => 'Automation';
 
   @override
-  String get exp_story => 'Before it became a profession, it was curiosity: since my teens I wrote scripts to automate tasks and built websites with HTML, Photoshop and CorelDRAW. I also built VBA spreadsheets to help run small businesses. That drive to automate whatever is repetitive became a career and still shapes how I work.';
+  String get exp_story =>
+      'Before it became a profession, it was curiosity: since my teens I wrote scripts to automate tasks and built websites with HTML, Photoshop and CorelDRAW. I also built VBA spreadsheets to help run small businesses. That drive to automate whatever is repetitive became a career and still shapes how I work.';
 
   @override
   String get exp_story_sub => 'Curiosity that became a profession';
@@ -392,7 +431,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tag_opensource => 'Open source';
 
   @override
-  String get p_portfolio => 'This site: a Flutter Web portfolio with light and dark themes, Portuguese and English, and a contact form delivered by e-mail. No cookies or trackers, and the code is open.';
+  String get p_portfolio =>
+      'This site: a Flutter Web portfolio with light and dark themes, Portuguese and English, and a contact form delivered by e-mail. No cookies or trackers, and the code is open.';
 
   @override
   String get hl_portfolio => 'Flutter Web with responsive_pro|PHP form that stores no data|No cookies or trackers (LGPD)';

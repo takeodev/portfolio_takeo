@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/widgets/app_button.dart';
+import 'package:portfolio_takeo/ui/palette/command_palette.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
 import 'package:portfolio_takeo/theme/app_theme.dart';
@@ -29,6 +31,18 @@ class CustomDrawer extends StatelessWidget {
                 SizedBox(height: context.mix(0.6)),
                 Text(aL.profession, textAlign: TextAlign.center, style: context.text.small),
                 SizedBox(height: context.mix(2)),
+                AppButton(
+                  primary: false,
+                  dense: true,
+                  text: aL.palette_button.replaceAll(' (Ctrl+K)', ''),
+                  icon: Icon(Icons.search_rounded, color: AppColors.textSecondary, size: context.icon(4.5)),
+                  onTap: () {
+                    final nav = Navigator.of(context);
+                    nav.pop(); // closes the drawer first
+                    CommandPalette.open(nav.context);
+                  },
+                ),
+                SizedBox(height: context.mix(1)),
                 const NaviBar(drawer: true),
                 const Divider(),
                 SizedBox(height: context.mix(1)),

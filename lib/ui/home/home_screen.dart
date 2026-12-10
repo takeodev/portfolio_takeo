@@ -1,6 +1,9 @@
 import 'dart:ui' show SemanticsRole;
 import 'package:flutter/rendering.dart' show RenderAbstractViewport, ScrollCacheExtent;
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show HardwareKeyboard, KeyDownEvent, KeyEvent, LogicalKeyboardKey;
+import 'package:portfolio_takeo/ui/palette/command_palette.dart';
+import 'package:portfolio_takeo/ui/tour/tour_guide.dart';
 import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/widgets/brand_icon.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
@@ -41,6 +44,16 @@ class _HomeScreenState extends State<HomeScreen> {
     controller.measure = _measureOffsets;
     _scroll = controller.scroll..addListener(_detectCurrentSection);
     WidgetsBinding.instance.addPostFrameCallback((_) => _captureOffsets());
+    HardwareKeyboard.instance.addHandler(_onKey);
+  }
+
+  /// Ctrl+K / Cmd+K opens the command palette from anywhere on the page, with or without a focused widget.
+  bool _onKey(KeyEvent e) {
+    final kb = HardwareKeyboard.instance;
+    if (e is! KeyDownEvent || e.logicalKey != LogicalKeyboardKey.keyK || !(kb.isControlPressed || kb.isMetaPressed)) return false;
+    if (TourGuide.running) return false;
+    CommandPalette.open(context);
+    return true;
   }
 
   /// Scroll offset that puts the top of each section at the top of the viewport (independent of the current scroll position).
@@ -71,6 +84,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   void dispose() {
+    HardwareKeyboard.instance.removeHandler(_onKey);
     _scroll.removeListener(_detectCurrentSection);
     super.dispose();
   }

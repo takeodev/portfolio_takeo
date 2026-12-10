@@ -18,6 +18,8 @@ import 'package:responsive_pro/responsive_pro.dart';
 class TourGuide {
   static OverlayEntry? _entry;
 
+  static bool get running => _entry != null;
+
   static void start(BuildContext context) {
     if (_entry != null) return;
     final overlay = Overlay.of(context, rootOverlay: true);

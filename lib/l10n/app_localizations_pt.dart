@@ -53,7 +53,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get tour_welcome_title => 'Bem-vindo ao meu portfólio';
 
   @override
-  String get tour_welcome_text => 'Um tour rápido, de uns 30 segundos, mostra o que há aqui. Use os botões ou as setas do teclado; Esc encerra.';
+  String get tour_welcome_text =>
+      'Um tour rápido, de uns 30 segundos, mostra o que há aqui. Use os botões ou as setas do teclado; Esc encerra.';
 
   @override
   String get tour_menu_title => 'Navegação';
@@ -110,6 +111,33 @@ class AppLocalizationsPt extends AppLocalizations {
   String get tour_whatsapp_text => 'Prefere conversar? Fale comigo a qualquer momento.';
 
   @override
+  String get palette_button => 'Buscar comandos (Ctrl+K)';
+
+  @override
+  String get palette_hint => 'Digite uma seção ou ação…';
+
+  @override
+  String get palette_empty => 'Nada encontrado.';
+
+  @override
+  String get palette_keys => '↑ ↓ navegar · Enter abrir · Esc fechar';
+
+  @override
+  String get palette_go => 'Ir para';
+
+  @override
+  String get palette_actions => 'Ação';
+
+  @override
+  String get palette_links => 'Link';
+
+  @override
+  String get palette_email => 'Enviar e-mail';
+
+  @override
+  String get palette_source => 'Ver o código deste site';
+
+  @override
   String get home => 'Início';
 
   @override
@@ -128,7 +156,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get download_resume => 'Baixar Currículo';
 
   @override
-  String get whatsapp_message => 'Olá *Takeo*! Tudo bem?\nEu te encontrei via Portfólio (`https://takeodev.com/`)!\nTeria alguns minutos para conversar?';
+  String get whatsapp_message =>
+      'Olá *Takeo*! Tudo bem?\nEu te encontrei via Portfólio (`https://takeodev.com/`)!\nTeria alguns minutos para conversar?';
 
   @override
   String get skills => 'Tecnologias';
@@ -194,34 +223,42 @@ class AppLocalizationsPt extends AppLocalizations {
   String get copied => 'Copiado para a área de transferência!';
 
   @override
-  String get p_checkout => 'Aplicativo de autoatendimento para maquininhas Smart POS (PagSeguro Moderninha Smart2). O cliente escaneia os produtos, escolhe a forma de pagamento e paga sozinho, em minimercados de condomínio sem atendente. Pensado para hardware simples: sem animações pesadas e com botões grandes.';
+  String get p_checkout =>
+      'Aplicativo de autoatendimento para maquininhas Smart POS (PagSeguro Moderninha Smart2). O cliente escaneia os produtos, escolhe a forma de pagamento e paga sozinho, em minimercados de condomínio sem atendente. Pensado para hardware simples: sem animações pesadas e com botões grandes.';
 
   @override
-  String get p_preco => 'Painel administrativo e tabloide de ofertas para lojas com PDV: produtos, preços, estoque, dados fiscais, usuários, empresas, lojas, pagamentos e relatórios. Roda em Android e Web, com API em Laravel e MariaDB.';
+  String get p_preco =>
+      'Painel administrativo e tabloide de ofertas para lojas com PDV: produtos, preços, estoque, dados fiscais, usuários, empresas, lojas, pagamentos e relatórios. Roda em Android e Web, com API em Laravel e MariaDB.';
 
   @override
-  String get p_bridge => 'SaaS que emite NFC-e e NF-e via SEFAZ para lojistas, com painel próprio, API REST documentada em três idiomas, numeração fiscal atômica, contingência offline, cobrança por plano e painéis com gráficos interativos.';
+  String get p_bridge =>
+      'SaaS que emite NFC-e e NF-e via SEFAZ para lojistas, com painel próprio, API REST documentada em três idiomas, numeração fiscal atômica, contingência offline, cobrança por plano e painéis com gráficos interativos.';
 
   @override
-  String get p_responsive => 'Plugin Flutter 100% Dart para responsividade: medidas proporcionais à tela, escala de fonte com acessibilidade e adaptação automática de layouts em Android, iOS, Web e Desktop. Usado em todos os meus apps.';
+  String get p_responsive =>
+      'Plugin Flutter 100% Dart para responsividade: medidas proporcionais à tela, escala de fonte com acessibilidade e adaptação automática de layouts em Android, iOS, Web e Desktop. Usado em todos os meus apps.';
 
   @override
-  String get p_pagseguro => 'Plugin Flutter (não oficial) para o PlugPagServiceWrapper da PagSeguro: pagamentos, estornos, recibos, parcelamento e eventos da maquininha Smart no Android. Base do Poupa Checkout.';
+  String get p_pagseguro =>
+      'Plugin Flutter (não oficial) para o PlugPagServiceWrapper da PagSeguro: pagamentos, estornos, recibos, parcelamento e eventos da maquininha Smart no Android. Base do Poupa Checkout.';
 
   @override
   String get view_projects => 'Ver projetos';
 
   @override
-  String get hl_checkout => 'Atende lojas sem funcionário|Leitura de código de barras e pagamento no próprio terminal|Feito para hardware simples';
+  String get hl_checkout =>
+      'Atende lojas sem funcionário|Leitura de código de barras e pagamento no próprio terminal|Feito para hardware simples';
 
   @override
-  String get hl_preco => 'Produtos, preços, estoque e tabloide num só painel|Dados fiscais e relatórios por loja|Android e Web com a mesma base de código';
+  String get hl_preco =>
+      'Produtos, preços, estoque e tabloide num só painel|Dados fiscais e relatórios por loja|Android e Web com a mesma base de código';
 
   @override
   String get hl_bridge => 'Emissão de NFC-e via SEFAZ|Numeração fiscal sem repetição e contingência offline|API documentada em 3 idiomas';
 
   @override
-  String get hl_responsive => 'Medidas proporcionais à tela e escala de fonte|Respeita a fonte do sistema (acessibilidade)|Android, iOS, Web e Desktop';
+  String get hl_responsive =>
+      'Medidas proporcionais à tela e escala de fonte|Respeita a fonte do sistema (acessibilidade)|Android, iOS, Web e Desktop';
 
   @override
   String get hl_pagseguro => 'Pagamento, estorno e recibo na maquininha|Parcelamento e eventos do terminal|Testado em maquininhas reais';
@@ -269,7 +306,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get form_consent => 'Concordo em enviar estes dados ao Takeo para receber uma resposta à minha mensagem.';
 
   @override
-  String get form_privacy => 'Seus dados são usados só para responder e não ficam guardados neste site. A mensagem chega por e-mail (Gmail).';
+  String get form_privacy =>
+      'Seus dados são usados só para responder e não ficam guardados neste site. A mensagem chega por e-mail (Gmail).';
 
   @override
   String get form_send => 'Enviar mensagem';
@@ -326,7 +364,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get exp1_company => 'Visual Mix Tecnologia para o Varejo';
 
   @override
-  String get exp1_text => 'PDV de varejo de grande escala: pagamentos (TEF), regras fiscais, integrações e periféricos. Modernização de sistemas legados de Delphi 6 para Delphi 13.';
+  String get exp1_text =>
+      'PDV de varejo de grande escala: pagamentos (TEF), regras fiscais, integrações e periféricos. Modernização de sistemas legados de Delphi 6 para Delphi 13.';
 
   @override
   String get exp2_period => '2024 – 2026';
@@ -338,7 +377,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get exp2_company => 'Projetos independentes';
 
   @override
-  String get exp2_text => 'Criei o Poupa Preço, o Poupa Checkout e o Bridge Fiscal: apps Flutter, APIs em Laravel e integração com Smart POS PagSeguro.';
+  String get exp2_text =>
+      'Criei o Poupa Preço, o Poupa Checkout e o Bridge Fiscal: apps Flutter, APIs em Laravel e integração com Smart POS PagSeguro.';
 
   @override
   String get exp3_period => '2017 – 2024';
@@ -350,7 +390,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get exp3_company => 'Peralta Distribuidora de Alimentos';
 
   @override
-  String get exp3_text => 'Apps em Flutter, APIs em Laravel, sistemas web e desktop em Delphi, e administração de SQL Server e Oracle. Comecei na infraestrutura e no suporte.';
+  String get exp3_text =>
+      'Apps em Flutter, APIs em Laravel, sistemas web e desktop em Delphi, e administração de SQL Server e Oracle. Comecei na infraestrutura e no suporte.';
 
   @override
   String get exp4_period => '2013 – 2016';
@@ -383,7 +424,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get exp_tag_automation => 'Automação';
 
   @override
-  String get exp_story => 'Antes de virar profissão, era curiosidade: desde a adolescência eu criava scripts para automatizar tarefas e montava sites com HTML, Photoshop e CorelDRAW. Também fiz planilhas em VBA para ajudar na administração de empresas. Essa vontade de automatizar o que é repetitivo virou carreira e ainda guia a forma como eu trabalho.';
+  String get exp_story =>
+      'Antes de virar profissão, era curiosidade: desde a adolescência eu criava scripts para automatizar tarefas e montava sites com HTML, Photoshop e CorelDRAW. Também fiz planilhas em VBA para ajudar na administração de empresas. Essa vontade de automatizar o que é repetitivo virou carreira e ainda guia a forma como eu trabalho.';
 
   @override
   String get exp_story_sub => 'Curiosidade que virou profissão';
@@ -392,7 +434,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get tag_opensource => 'Código aberto';
 
   @override
-  String get p_portfolio => 'Este site: portfólio em Flutter Web com tema claro e escuro, português e inglês e formulário de contato com envio por e-mail. Sem cookies nem rastreadores, e o código está aberto.';
+  String get p_portfolio =>
+      'Este site: portfólio em Flutter Web com tema claro e escuro, português e inglês e formulário de contato com envio por e-mail. Sem cookies nem rastreadores, e o código está aberto.';
 
   @override
   String get hl_portfolio => 'Flutter Web com responsive_pro|Formulário em PHP que não guarda os dados|Sem cookies nem rastreadores (LGPD)';

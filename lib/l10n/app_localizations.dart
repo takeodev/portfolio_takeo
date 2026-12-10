@@ -90,10 +90,7 @@ abstract class AppLocalizations {
   ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[
-    Locale('en'),
-    Locale('pt')
-  ];
+  static const List<Locale> supportedLocales = <Locale>[Locale('en'), Locale('pt')];
 
   /// No description provided for @presentation.
   ///
@@ -292,6 +289,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Prefer to talk? Message me any time.'**
   String get tour_whatsapp_text;
+
+  /// No description provided for @palette_button.
+  ///
+  /// In en, this message translates to:
+  /// **'Search commands (Ctrl+K)'**
+  String get palette_button;
+
+  /// No description provided for @palette_hint.
+  ///
+  /// In en, this message translates to:
+  /// **'Type a section or action…'**
+  String get palette_hint;
+
+  /// No description provided for @palette_empty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing found.'**
+  String get palette_empty;
+
+  /// No description provided for @palette_keys.
+  ///
+  /// In en, this message translates to:
+  /// **'↑ ↓ navigate · Enter open · Esc close'**
+  String get palette_keys;
+
+  /// No description provided for @palette_go.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to'**
+  String get palette_go;
+
+  /// No description provided for @palette_actions.
+  ///
+  /// In en, this message translates to:
+  /// **'Action'**
+  String get palette_actions;
+
+  /// No description provided for @palette_links.
+  ///
+  /// In en, this message translates to:
+  /// **'Link'**
+  String get palette_links;
+
+  /// No description provided for @palette_email.
+  ///
+  /// In en, this message translates to:
+  /// **'Send e-mail'**
+  String get palette_email;
+
+  /// No description provided for @palette_source.
+  ///
+  /// In en, this message translates to:
+  /// **'View this site\'s source code'**
+  String get palette_source;
 
   /// No description provided for @home.
   ///
@@ -886,18 +937,18 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
 }
 
 AppLocalizations lookupAppLocalizations(Locale locale) {
-
-
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
-    case 'en': return AppLocalizationsEn();
-    case 'pt': return AppLocalizationsPt();
+    case 'en':
+      return AppLocalizationsEn();
+    case 'pt':
+      return AppLocalizationsPt();
   }
 
   throw FlutterError(
     'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
     'an issue with the localizations generation tool. Please file an issue '
     'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.'
+    'that was used.',
   );
 }

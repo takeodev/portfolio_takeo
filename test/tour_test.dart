@@ -49,7 +49,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(find.text('Finish'), findsNothing);
     await tester.pump(const Duration(seconds: 1));
-    expect(tester.state<ScrollableState>(find.byType(Scrollable).first).position.pixels, 0, reason: 'back at the top of the page');
+    expect(tester.element(find.byType(MaterialApp)).read<SectionController>().scroll.position.pixels, 0, reason: 'back at the top of the page');
   });
 }
 

@@ -64,6 +64,7 @@ O objetivo do portfólio é mostrar, de forma simples e direta, do que sou capaz
 - 🧭 **Linha do tempo curta:** anos de experiência calculados a partir de uma data inicial (`kCareerStart`), para nunca ficarem
   desatualizados.
 - 🧭 **Tour guiado:** botão no topo que percorre o site em 10 passos, com setas do teclado e `Esc`. Só abre quando o visitante pede e não guarda nada.
+- ⌨️ **Paleta de comandos:** `Ctrl+K` (ou `Cmd+K`) abre uma busca para ir a uma seção, trocar tema e idioma, baixar o currículo e abrir os links.
 - ✨ **Abertura animada:** o logotipo é desenhado traço a traço e pode ser pulado por toque ou tecla.
 
 ---

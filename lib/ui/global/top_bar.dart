@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
+import 'package:portfolio_takeo/ui/palette/command_palette.dart';
 import 'package:portfolio_takeo/ui/tour/tour_guide.dart';
 import 'package:portfolio_takeo/brain/tour.dart';
 import 'package:portfolio_takeo/brain/constants.dart';
@@ -85,9 +86,45 @@ class TopBar extends StatelessWidget {
                 else
                   const Spacer(),
                 KeyedSubtree(key: tourKeys[TourId.language], child: const AppLocalizationsButton()),
+                if (wide) const _PaletteButton(),
                 const _TourButton(),
                 KeyedSubtree(key: tourKeys[TourId.theme], child: const _ThemeToggle()),
               ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Opens the command palette (the same as Ctrl+K).
+class _PaletteButton extends StatelessWidget {
+  const _PaletteButton();
+
+  @override
+  Widget build(BuildContext context) {
+    final label = AppLocalizations.of(context)!.palette_button;
+    return Padding(
+      padding: EdgeInsets.only(left: context.mix(1)),
+      child: Tooltip(
+        message: label,
+        excludeFromSemantics: true,
+        child: Semantics(
+          button: true,
+          label: label,
+          excludeSemantics: true,
+          child: InkWell(
+            customBorder: const CircleBorder(),
+            onTap: () => CommandPalette.open(context),
+            child: Container(
+              width: 48,
+              height: 48,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                border: Border.all(color: AppColors.borderStrong),
+              ),
+              child: Icon(Icons.search_rounded, color: AppColors.textPrimary, size: 24),
             ),
           ),
         ),
@@ -118,7 +155,10 @@ class _TourButton extends StatelessWidget {
             child: Container(
               width: 48,
               height: 48,
-              decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.borderStrong)),
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                border: Border.all(color: AppColors.borderStrong),
+              ),
               child: Icon(Icons.explore_outlined, color: AppColors.textPrimary, size: 24),
             ),
           ),
