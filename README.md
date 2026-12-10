@@ -1,34 +1,111 @@
 <!-- Hash: 6486f78bf8412240c6e10e7c4027919d: 8e171bda1389bf6a88fbb32757b77fff | e3fe6d057f44794ab6098de4ada86d80: 4f6a086bc020299bc1605cd6b8ac1cde -->
 # Portfólio · Takeo Dev
 
-Portfólio profissional de **Fernando Takeo Miyaji** (desenvolvedor Full-stack / Flutter), feito em Flutter Web.
+[![Site](https://img.shields.io/badge/site-takeodev.com-1769E8)](https://www.takeodev.com/)
+[![Flutter Web](https://img.shields.io/badge/Flutter-Web-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
 
-**Site:** <https://www.takeodev.com/> · **LinkedIn:** <https://www.linkedin.com/in/takes/>
+<p align="center">
+  <a href="https://www.takeodev.com/">
+    <img src="web/icons/Icon-192.png" alt="Portfólio Takeo Dev" width="120">
+  </a>
+</p>
+
+---
+
+**Portfólio** profissional de **Fernando Takeo Miyaji**, desenvolvedor Full-stack / Flutter, feito em
+**Flutter Web** e publicado em <https://www.takeodev.com/>.
+
+> 🔓 Código aberto para quem quiser ver como o site é feito. Não há cookies, rastreadores nem requisições a terceiros.
 
 <p align="center">
   <img src="web/og.png" alt="Prévia do portfólio" width="640">
 </p>
 
-## O que tem aqui
+---
 
-- Seções de apresentação, tecnologias, projetos, experiência e contato, com abertura animada do logotipo.
-- Tema claro e escuro (segue o sistema; o botão do topo alterna) e site em português e inglês.
-- Responsivo de 390 px a telas largas, usando o pacote
-  [responsive_pro](https://pub.dev/packages/responsive_pro), também de minha autoria.
-- Acessível: rótulos para leitores de tela, foco por teclado, alvos de toque grandes e respeito a "reduzir movimento".
-- Privacidade (LGPD): sem cookies, sem rastreadores e sem requisições a terceiros (fonte, CanvasKit e ícones saem do próprio site).
-  A escolha de tema não é gravada no navegador. Política em [web/privacidade.html](web/privacidade.html).
-- Formulário de contato que envia o e-mail por SMTP pelo servidor, sem guardar nada
-  ([server/contact.php](server/contact.php)): checagem de origem, limite de envios, consentimento e proteção contra injeção de cabeçalhos.
-- Anos de experiência calculados a partir de uma data inicial ("kCareerStart"), para nunca ficarem desatualizados.
+## <span id="sumario"></span> 📘 Sumário
 
-## Tecnologias
+- [Sobre](#1-sobre)
+- [Recursos](#2-recursos)
+- [Tecnologias](#3-tecnologias)
+- [Como Executar](#4-executar)
+    - [Rodar e Testar](#4-1-rodar)
+    - [Publicar](#4-2-publicar)
+- [Estrutura do Projeto](#5-estrutura)
+- [Notas Importantes](#6-notas-importantes)
+- [Desenvolvedor](#7-desenvolvedor)
+- [Licença](#8-licenca)
+- [Contribuições](#9-contribuicao)
 
-Flutter 3 (Web, CanvasKit), Dart, Provider, responsive_pro, flutter_svg, textos em `.arb` (pt e en), PHP 8 para o formulário, Nginx.
+---
 
-## Estrutura
+## <span id="1-sobre"></span> 🎯 Sobre
 
+O objetivo do portfólio é mostrar, de forma simples e direta, do que sou capaz:
+
+- Apresentação, tecnologias, projetos, experiência e contato em uma única página
+- Projetos reais, como o Poupa Checkout, o Poupa Preço, o Bridge Fiscal e o pacote
+  [responsive_pro](https://pub.dev/packages/responsive_pro)
+- Currículo para baixar e link para o LinkedIn, sem repetir tudo o que já está lá
+- Código aberto, para quem quiser conferir a qualidade do que eu escrevo
+
+---
+
+## <span id="2-recursos"></span> ✨ Recursos
+
+- 🎨 **Tema claro e escuro:** segue o sistema do visitante e o botão do topo alterna. A escolha não é gravada no navegador.
+- 🌎 **Português e inglês:** textos em `.arb`, idioma inicial pelo navegador.
+- 📱 **Responsivo:** de 390 px a telas largas, com o pacote [responsive_pro](https://pub.dev/packages/responsive_pro).
+- ♿ **Acessível:** rótulos para leitores de tela, foco por teclado, alvos de toque grandes e respeito a "reduzir movimento".
+- 🔒 **Privacidade (LGPD):** sem cookies e sem rastreadores. Fonte, CanvasKit e ícones saem do próprio site.
+  Política em [web/privacidade.html](web/privacidade.html).
+- ✉️ **Formulário de contato:** envia o e-mail por SMTP pelo servidor, sem guardar nada
+  ([server/contact.php](server/contact.php)). Tem checagem de origem, limite de envios, consentimento e proteção contra
+  injeção de cabeçalhos.
+- 🧭 **Linha do tempo curta:** anos de experiência calculados a partir de uma data inicial (`kCareerStart`), para nunca ficarem
+  desatualizados.
+- ✨ **Abertura animada:** o logotipo é desenhado traço a traço e pode ser pulado por toque ou tecla.
+
+---
+
+## <span id="3-tecnologias"></span> 🧰 Tecnologias
+
+| Área          | Uso                                                   |
+|---------------|-------------------------------------------------------|
+| Front-end     | Flutter 3 (Web, CanvasKit), Dart, Provider            |
+| Layout        | responsive_pro, flutter_svg                           |
+| Textos        | `.arb` (pt e en), `flutter gen-l10n`                  |
+| Formulário    | PHP 8 (SMTP com TLS), sem banco de dados              |
+| Servidor      | Nginx                                                 |
+
+---
+
+## <span id="4-executar"></span> 🚀 Como Executar
+
+### <span id="4-1-rodar"></span> ▶️ Rodar e Testar
+
+``` bash
+flutter pub get
+flutter gen-l10n
+flutter run -d chrome
+flutter test
 ```
+
+### <span id="4-2-publicar"></span> 📦 Publicar
+
+``` bash
+flutter build web --release --no-web-resources-cdn
+```
+
+O `--no-web-resources-cdn` é obrigatório: sem ele o site busca arquivos no Google e expõe o IP do visitante.
+Detalhes do servidor e do formulário em [server/README.md](server/README.md).
+
+---
+
+## <span id="5-estrutura"></span> 🗂 Estrutura do Projeto
+
+``` text
 lib/
   brain/      constantes, controladores (seção, tema, idioma) e funções
   theme/      cores, degradês, formas e estilos de texto (fonte única da aparência)
@@ -40,27 +117,40 @@ test/         testes de layout (390, 820 e 1440 px, claro e escuro) e do formul�
 web/          index.html, ícones e páginas da política de privacidade
 ```
 
-## Como rodar
+---
 
-```
-flutter pub get
-flutter gen-l10n
-flutter run -d chrome
-flutter test
-```
+## <span id="6-notas-importantes"></span> 📝 Notas Importantes
 
-## Como publicar
+- O arquivo real de configuração do e-mail (`server/contact.env`) **nunca** é versionado.
+  Use `server/contact.env.example` como modelo.
+- O formulário só envia no servidor com PHP. Com `flutter run` o endereço `/api/contact.php` não existe e o envio falha.
+- Histórico de mudanças em [CHANGELOG.md](CHANGELOG.md).
 
-```
-flutter build web --release --no-web-resources-cdn
-```
+---
 
-O `--no-web-resources-cdn` é obrigatório: sem ele o site busca arquivos no Google e expõe o IP do visitante.
-Detalhes do servidor e do formulário em [server/README.md](server/README.md).
-O arquivo real de configuração do e-mail (`server/contact.env`) nunca é versionado; veja `server/contact.env.example`.
+## <span id="7-desenvolvedor"></span> 👨‍💻 Desenvolvedor
 
-## Histórico
+<p align="center">
+  <a href="https://www.takeodev.com/">
+    <img src="assets/images/profile.png" width="120" height="120" alt="Foto de Perfil">
+  </a>
+  <br>
+  <b>Fernando Takeo Miyaji</b>
+  <br>
+  <a href="https://www.linkedin.com/in/takes/">LinkedIn</a> · <a href="https://github.com/takeodev">GitHub</a>
+</p>
 
-Veja o [CHANGELOG](CHANGELOG.md).
+---
+
+## <span id="8-licenca"></span> ⚖️ Licença
+
+MIT © 2026 **Fernando Takeo Miyaji**
+
+---
+
+## <span id="9-contribuicao"></span> ⭐ Contribuições
+
+Sugestões e Pull Requests são sempre Bem Vindos!
+Se gostou do projeto, considere dar uma estrela no **[GitHub](https://github.com/takeodev/portfolio)**.
 
 <!-- Hash: a1acd94f9aa84f55e775a45efebc9cc2: 6db3a0d37641ce96c2ccd86fd5c24af0 | bac953e88f6d79514b0b6fc42eb6f3b7: 43a6da8ce435f585b4e067c2b153bc99 -->
