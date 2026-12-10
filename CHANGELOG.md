@@ -7,6 +7,15 @@
 - [Improve] "_README.md_": seção "_Licença_" separa o código (MIT) do conteúdo pessoal (direitos reservados).
 - [Improve] Repositório renomeado para "_portfolio_takeo_": link do projeto "_Portfólio_" e do README atualizados.
 - [Remove] "**index.html**": marca de carregamento (ficam só o fundo e a abertura do logotipo).
+- [Add] Acessibilidade: "**SemanticsBinding.ensureSemantics**" em "**main**" (leitor de tela sem passo extra) e marcos "**SemanticsRole**".
+- [Add] "**HomeScreen**" e "**TopBar**": menu como "_navigation_", cada seção como "_region_" nomeada e rodapé como "_contentInfo_".
+- [Add] "**SectionTitle**" e "**IntroductionScreen**": títulos com "**headingLevel**" (1 na apresentação, 2 nas seções).
+- [Add] "**AppGradients.text**": degradê de texto com contraste AA; "**accent**" e "**warning**" do tema claro mais escuros.
+- [Add] "test/accessibility_test.dart": contraste AA das cores de texto, marcos, nome único do botão de tema e conteúdo lido sem rolar.
+- [Fix] "**FadeSlideIn**": seções ainda não rolada ficavam vazias para leitores de tela ("**alwaysIncludeSemantics**").
+- [Fix] Botão de tema: nome lido duas vezes ("**Tooltip**" com "**excludeFromSemantics**").
+- [Fix] Bandeiras de idioma: "**InkWell**" no lugar de "~~GestureDetector~~" (foco e ativação por teclado).
+- [Fix] "**TopBar**": rótulo do botão de menu traduzido ("~~_Menu_~~" => "_Abrir menu_" / "_Open menu_").
 - [Improve] "**IntroSplash**" e "**index.html**": o logotipo é desenhado já na abertura da página (sem tela preta) e o Flutter continua.
 - [Add] "tool/gen_boot_logo.py" e "**bootElapsedMs**": geram o desenho do "_index.html_" e sincronizam o tempo com o Flutter.
 - [Improve] Publicação com "_--wasm_" (WebAssembly; JS como reserva): primeiro quadro cerca de 1 s mais rápido e 0,3 MB menos no Chrome.

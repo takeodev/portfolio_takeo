@@ -36,48 +36,54 @@ class TopBar extends StatelessWidget {
             color: AppColors.bg.withValues(alpha: 0.78),
             border: Border(bottom: BorderSide(color: AppColors.border)),
           ),
-          child: Row(
-            children: [
-              if (!wide)
-                IconButton(
-                  tooltip: 'Menu',
-                  onPressed: onMenu,
-                  icon: Icon(Icons.menu_rounded, color: AppColors.textPrimary),
-                ),
-              Semantics(
-                button: true,
-                label: kTxtName,
-                excludeSemantics: true,
-                child: InkWell(
-                  onTap: () => context.read<SectionController>().goTo(0),
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 8),
-                    child: Image.asset('assets/images/logo.webp', height: h - 16),
+          child: Semantics(
+            container: true,
+            explicitChildNodes: true,
+            role: SemanticsRole.navigation,
+            label: aL.nav_label,
+            child: Row(
+              children: [
+                if (!wide)
+                  IconButton(
+                    tooltip: aL.menu_open,
+                    onPressed: onMenu,
+                    icon: Icon(Icons.menu_rounded, color: AppColors.textPrimary),
                   ),
-                ),
-              ),
-              if (wide)
-                // The links shrink instead of overflowing when the window is narrow or the text scale is large.
-                Expanded(
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        NaviButton(text: aL.home, section: 0),
-                        NaviButton(text: aL.skills, section: 1),
-                        NaviButton(text: aL.projects, section: 2),
-                        NaviButton(text: aL.experience, section: 3),
-                        NaviButton(text: aL.contacts, section: 4),
-                      ],
+                Semantics(
+                  button: true,
+                  label: kTxtName,
+                  excludeSemantics: true,
+                  child: InkWell(
+                    onTap: () => context.read<SectionController>().goTo(0),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 8),
+                      child: Image.asset('assets/images/logo.webp', height: h - 16),
                     ),
                   ),
-                )
-              else
-                const Spacer(),
-              const AppLocalizationsButton(),
-              const _ThemeToggle(),
-            ],
+                ),
+                if (wide)
+                  // The links shrink instead of overflowing when the window is narrow or the text scale is large.
+                  Expanded(
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          NaviButton(text: aL.home, section: 0),
+                          NaviButton(text: aL.skills, section: 1),
+                          NaviButton(text: aL.projects, section: 2),
+                          NaviButton(text: aL.experience, section: 3),
+                          NaviButton(text: aL.contacts, section: 4),
+                        ],
+                      ),
+                    ),
+                  )
+                else
+                  const Spacer(),
+                const AppLocalizationsButton(),
+                const _ThemeToggle(),
+              ],
+            ),
           ),
         ),
       ),
@@ -98,6 +104,7 @@ class _ThemeToggle extends StatelessWidget {
       padding: EdgeInsets.only(left: context.mix(1)),
       child: Tooltip(
         message: label,
+        excludeFromSemantics: true,
         child: Semantics(
           button: true,
           label: label,
@@ -108,7 +115,10 @@ class _ThemeToggle extends StatelessWidget {
             child: Container(
               width: 48,
               height: 48,
-              decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: AppColors.borderStrong)),
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                border: Border.all(color: AppColors.borderStrong),
+              ),
               child: Icon(theme.light ? Icons.dark_mode_rounded : Icons.light_mode_rounded, color: AppColors.textPrimary, size: 24),
             ),
           ),

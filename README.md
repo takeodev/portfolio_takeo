@@ -53,7 +53,9 @@ O objetivo do portfólio é mostrar, de forma simples e direta, do que sou capaz
 - 🎨 **Tema claro e escuro:** segue o sistema do visitante e o botão do topo alterna. A escolha não é gravada no navegador.
 - 🌎 **Português e inglês:** textos em `.arb`, idioma inicial pelo navegador.
 - 📱 **Responsivo:** de 390 px a telas largas, com o pacote [responsive_pro](https://pub.dev/packages/responsive_pro).
-- ♿ **Acessível:** rótulos para leitores de tela, foco por teclado, alvos de toque grandes e respeito a "reduzir movimento".
+- ♿ **Acessível:** leitores de tela recebem menu, seções e rodapé como marcos, títulos em níveis, imagens com descrição e o conteúdo
+  completo mesmo antes de rolar. Contraste mínimo 4,5:1 (testado nos dois temas), foco e ativação por teclado, alvos de toque grandes
+  e respeito a "reduzir movimento". Não há áudio nem vídeo, então nada depende de som (quem não ouve usa o site por inteiro).
 - 🔒 **Privacidade (LGPD):** sem cookies e sem rastreadores. Fonte, CanvasKit e ícones saem do próprio site.
   Política em [web/privacidade.html](web/privacidade.html).
 - ✉️ **Formulário de contato:** envia o e-mail por SMTP pelo servidor, sem guardar nada

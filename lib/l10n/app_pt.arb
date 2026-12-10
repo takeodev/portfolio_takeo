@@ -5,6 +5,8 @@
     "about_me": "Desenvolvedor Full-stack com foco em Flutter e mais de {years} anos de experiência em soluções para web, mobile e varejo. Crio apps Android e Web, APIs em Laravel, integrações com Smart POS (PagSeguro) e sistemas de checkout e emissão fiscal.\n\nGosto de resolver problemas reais com código limpo, arquitetura bem pensada e entregas contínuas.",
     "pt_br": "Português (Brasil)",
     "en_us": "Inglês (US)",
+    "nav_label": "Menu principal",
+    "menu_open": "Abrir menu",
     "home": "Início",
     "contacts": "Contatos",
     "projects": "Projetos",

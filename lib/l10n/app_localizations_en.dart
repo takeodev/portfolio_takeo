@@ -26,6 +26,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get en_us => 'English (US)';
 
   @override
+  String get nav_label => 'Main menu';
+
+  @override
+  String get menu_open => 'Open menu';
+
+  @override
   String get home => 'Home';
 
   @override

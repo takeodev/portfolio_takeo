@@ -52,11 +52,13 @@ class _FlagButtonState extends State<_FlagButton> {
       excludeSemantics: true,
       child: Tooltip(
         message: widget.tooltip,
+        excludeFromSemantics: true,
         child: MouseRegion(
           cursor: SystemMouseCursors.click,
           onEnter: (_) => setState(() => _hover = true),
           onExit: (_) => setState(() => _hover = false),
-          child: GestureDetector(
+          child: InkWell(
+            borderRadius: BorderRadius.circular(AppRadius.sm),
             onTap: widget.onTap,
             child: AnimatedOpacity(
               duration: const Duration(milliseconds: 150),

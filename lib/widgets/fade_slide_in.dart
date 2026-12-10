@@ -58,8 +58,11 @@ class _FadeSlideInState extends State<FadeSlideIn> with SingleTickerProviderStat
     return AnimatedBuilder(
       animation: _v,
       child: widget.child,
+      // alwaysIncludeSemantics: Flutter hides zero-opacity widgets from screen readers, which would empty every section
+      // that has not been scrolled to yet.
       builder: (context, child) => Opacity(
         opacity: _v.value,
+        alwaysIncludeSemantics: true,
         child: Transform.translate(offset: Offset(0, 24 * (1 - _v.value)), child: child),
       ),
     );

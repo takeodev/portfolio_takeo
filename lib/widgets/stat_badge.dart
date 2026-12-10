@@ -19,7 +19,7 @@ class StatBadge extends StatelessWidget {
         children: [
           ShaderMask(
             blendMode: BlendMode.srcIn,
-            shaderCallback: (b) => AppGradients.brand.createShader(b),
+            shaderCallback: (b) => AppGradients.text.createShader(b),
             child: Text(value, style: context.text.h1),
           ),
           Text(label, style: context.text.small),

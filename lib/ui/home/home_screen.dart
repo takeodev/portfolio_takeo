@@ -1,3 +1,4 @@
+import 'dart:ui' show SemanticsRole;
 import 'package:flutter/rendering.dart' show RenderAbstractViewport, ScrollCacheExtent;
 import 'package:flutter/material.dart';
 import 'package:portfolio_takeo/widgets/brand_icon.dart';
@@ -92,21 +93,35 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       body: GlobalScaffold(
         child: SelectionArea(
-          child: ListView.builder(
-            controller: nav.scroll,
-            // Few light sections: build them all so their positions are always measurable.
-            scrollCacheExtent: const ScrollCacheExtent.pixels(20000),
-            itemCount: _sectionList.length + 1,
-            itemBuilder: (_, index) {
-              if (index >= _sectionList.length) return const FooterView();
-              return Container(
-                key: _keys[index],
-                child: PagePadding(
-                  isFirst: index == 0,
-                  child: FadeSlideIn(scroll: nav.scroll, child: _sectionList[index]),
-                ),
-              );
-            },
+          child: Semantics(
+            container: true,
+            explicitChildNodes: true,
+            child: ListView.builder(
+              controller: nav.scroll,
+              // Few light sections: build them all so their positions are always measurable.
+              scrollCacheExtent: const ScrollCacheExtent.pixels(20000),
+              itemCount: _sectionList.length + 1,
+              itemBuilder: (_, index) {
+                if (index >= _sectionList.length) {
+                  return Semantics(container: true, explicitChildNodes: true, role: SemanticsRole.contentInfo, child: const FooterView());
+                }
+                final aL = AppLocalizations.of(context)!;
+                final names = [aL.home, aL.skills, aL.projects, aL.experience, aL.contacts];
+                return Container(
+                  key: _keys[index],
+                  child: PagePadding(
+                    isFirst: index == 0,
+                    child: Semantics(
+                      container: true,
+                      explicitChildNodes: true,
+                      role: SemanticsRole.region,
+                      label: names[index],
+                      child: FadeSlideIn(scroll: nav.scroll, child: _sectionList[index]),
+                    ),
+                  ),
+                );
+              },
+            ),
           ),
         ),
       ),

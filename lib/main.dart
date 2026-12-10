@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/semantics.dart' show SemanticsBinding;
 import 'package:portfolio_takeo/brain/section_controller.dart';
 import 'package:portfolio_takeo/brain/theme_controller.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
@@ -11,6 +12,9 @@ import 'package:provider/provider.dart';
 // Hash: 6486f78bf8412240c6e10e7c4027919d: 8e171bda1389bf6a88fbb32757b77fff | e3fe6d057f44794ab6098de4ada86d80: 4f6a086bc020299bc1605cd6b8ac1cde
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  // Screen readers get the page right away (no hidden "enable accessibility" button to find first).
+  SemanticsBinding.instance.ensureSemantics();
   runApp(
     MultiProvider(
       providers: [

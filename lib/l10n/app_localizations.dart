@@ -125,6 +125,18 @@ abstract class AppLocalizations {
   /// **'English (US)'**
   String get en_us;
 
+  /// No description provided for @nav_label.
+  ///
+  /// In en, this message translates to:
+  /// **'Main menu'**
+  String get nav_label;
+
+  /// No description provided for @menu_open.
+  ///
+  /// In en, this message translates to:
+  /// **'Open menu'**
+  String get menu_open;
+
   /// No description provided for @home.
   ///
   /// In en, this message translates to:

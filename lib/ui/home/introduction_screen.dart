@@ -34,6 +34,8 @@ class IntroductionScreen extends StatelessWidget {
               SizedBox(height: context.mix(1.5)),
               Semantics(
                 header: true,
+                headingLevel: 1,
+                container: true,
                 child: Text.rich(
                   TextSpan(
                     text: '${aL.presentation} ',
@@ -50,7 +52,7 @@ class IntroductionScreen extends StatelessWidget {
               ),
               ShaderMask(
                 blendMode: BlendMode.srcIn,
-                shaderCallback: (b) => AppGradients.brand.createShader(b),
+                shaderCallback: (b) => AppGradients.text.createShader(b),
                 child: Text(aL.profession, style: context.text.displayAccent),
               ),
               SizedBox(height: context.mix(2)),

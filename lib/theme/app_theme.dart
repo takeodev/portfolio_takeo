@@ -25,12 +25,12 @@ abstract final class AppColors {
 
   static Color get primary => _p(const Color(0xFF6A53F5), const Color(0xFF5B3DF5));
   static Color get primaryDeep => const Color(0xFF4316DB);
-  static Color get accent => _p(const Color(0xFF00C9FF), const Color(0xFF007BA8)); // light: readable as text on white
+  static Color get accent => _p(const Color(0xFF00C9FF), const Color(0xFF00729C)); // light: AA contrast as text (5.0:1 on the page)
   static Color get link => _p(const Color(0xFF5B9DFF), const Color(0xFF1B5FD1));
 
   static Color get success => _p(const Color(0xFF3DDC84), const Color(0xFF0F7A43));
   static Color get error => _p(const Color(0xFFFF6B6B), const Color(0xFFC62F2F));
-  static Color get warning => _p(const Color(0xFFFFB74D), const Color(0xFFB36200));
+  static Color get warning => _p(const Color(0xFFFFB74D), const Color(0xFFA35800));
   static const whatsapp = Color(0xFF25D366);
 }
 
@@ -42,6 +42,16 @@ abstract final class AppGradients {
     colors: AppColors.light
         ? const [Color(0xFF4316DB), Color(0xFF5B3DF5), Color(0xFF0A86C9)]
         : const [Color(0xFF4316DB), Color(0xFF6A53F5), Color(0xFF00C9FF), Color(0xFFA1C4FD)],
+  );
+
+  /// Same look as [brand] but with the contrast text needs (WCAG AA, 4.5:1): the dark-purple start is lighter on dark, the cyan end
+  /// deeper on light. Use it for gradient text; [brand] stays for frames, glows and the logotype.
+  static LinearGradient get text => LinearGradient(
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+    colors: AppColors.light
+        ? const [Color(0xFF4316DB), Color(0xFF5B3DF5), Color(0xFF0872AB)]
+        : const [Color(0xFF8472FF), Color(0xFF00C9FF), Color(0xFFA1C4FD)],
   );
 
   /// Primary button fill (white text on it, in both modes).

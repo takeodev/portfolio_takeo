@@ -37,7 +37,7 @@ class ProjectCard extends StatelessWidget {
               children: [
                 ShaderMask(
                   blendMode: BlendMode.srcIn,
-                  shaderCallback: (b) => AppGradients.brand.createShader(b),
+                  shaderCallback: (b) => AppGradients.text.createShader(b),
                   child: Icon(p.icon, color: Colors.white, size: context.icon(6)),
                 ),
                 SizedBox(width: context.mix(1.2)),

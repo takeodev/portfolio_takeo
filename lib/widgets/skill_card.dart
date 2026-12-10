@@ -74,7 +74,7 @@ class _SkillCardState extends State<SkillCard> {
                     bottom: -context.mix(2),
                     child: ShaderMask(
                       blendMode: BlendMode.srcIn,
-                      shaderCallback: (b) => AppGradients.brand.createShader(b),
+                      shaderCallback: (b) => AppGradients.text.createShader(b),
                       child: Icon(
                         widget.icon,
                         size: context.icon(22),

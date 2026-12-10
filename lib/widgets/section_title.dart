@@ -14,12 +14,14 @@ class SectionTitle extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       header: true,
+      headingLevel: 2,
+      container: true,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           ShaderMask(
             blendMode: BlendMode.srcIn,
-            shaderCallback: (b) => AppGradients.brand.createShader(b),
+            shaderCallback: (b) => AppGradients.text.createShader(b),
             child: Text(label.toUpperCase(), style: context.text.overline),
           ),
           SizedBox(height: context.mix(0.6)),

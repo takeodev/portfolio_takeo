@@ -5,6 +5,8 @@
     "about_me": "Full-stack developer focused on Flutter, with over {years} years of experience building solutions for web, mobile and retail. I build Android and Web apps, Laravel APIs, Smart POS (PagSeguro) integrations, and checkout and tax-invoicing systems.\n\nI like solving real problems with clean code, well-thought architecture and continuous delivery.",
     "pt_br": "Portuguese (Brazil)",
     "en_us": "English (US)",
+    "nav_label": "Main menu",
+    "menu_open": "Open menu",
     "home": "Home",
     "contacts": "Contacts",
     "projects": "Projects",
