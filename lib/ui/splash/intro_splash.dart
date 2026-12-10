@@ -2,7 +2,9 @@ import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
+import 'package:portfolio_takeo/brain/boot_clock.dart';
 import 'package:portfolio_takeo/l10n/app_localizations.dart';
 import 'package:portfolio_takeo/theme/app_theme.dart';
 import 'package:portfolio_takeo/ui/splash/logo_contours.dart';
@@ -24,38 +26,60 @@ class IntroSplash extends StatefulWidget {
 }
 
 class _IntroSplashState extends State<IntroSplash> with SingleTickerProviderStateMixin {
-  static const _total = Duration(milliseconds: 3000);
-  late final AnimationController _c = AnimationController(vsync: this, duration: _total);
-  bool _show = !IntroSplash._played;
+  // Timeline in ms on the page clock. The outlines are drawn by web/index.html as soon as the page opens (same contours, same
+  // timing, see tool/gen_boot_logo.py) and this widget continues from there. The fill, the tagline and the fade-out start
+  // once the fill image is decoded (never before 1.2 s), so nothing is repeated, cut, or shown half-ready.
+  static const _drawStep = 70.2; // delay between contours
+  static const _drawSpan = 655.2; // time one contour takes to be drawn
+  static const _fillAt = 1200.0; // earliest start of the fill
+  static const _logoAsset = AssetImage('assets/images/logo.webp');
 
-  @override
-  void initState() {
-    super.initState();
-    _c.addStatusListener((s) {
-      if (s == AnimationStatus.completed && mounted) setState(() => _show = false);
-    });
+  late final Ticker _ticker = createTicker(_tick);
+  final ValueNotifier<double> _w = ValueNotifier(0); // page clock, ms
+  bool _show = !IntroSplash._played;
+  double _boot = 0; // ms already elapsed on the page when Flutter started
+  double? _readyAt; // page clock when the fill image became ready
+  double? _fillStart; // page clock when the fill begins (null: waiting for the image)
+
+  void _tick(Duration elapsed) {
+    final w = _boot + elapsed.inMicroseconds / 1000;
+    _w.value = w;
+    final ready = _readyAt;
+    if (ready != null) _fillStart ??= math.max(_fillAt, ready);
+    final f = _fillStart;
+    if (f != null && w >= f + 1800) {
+      _ticker.stop();
+      if (mounted) setState(() => _show = false);
+    }
   }
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    if (_show && !_c.isAnimating && _c.value == 0) {
+    if (_show && !_ticker.isActive && _w.value == 0) {
       if (MediaQuery.of(context).disableAnimations) {
         _show = false;
       } else {
         IntroSplash._played = true;
-        _c.forward();
+        _boot = bootElapsedMs();
+        _w.value = _boot;
+        _ticker.start();
+        void ready() => _readyAt ??= _w.value;
+        precacheImage(_logoAsset, context).then((_) => ready(), onError: (_) => ready());
       }
     }
   }
 
   void _skip() {
-    if (_c.value < 0.8) _c.value = 0.8;
+    final w = _w.value;
+    _readyAt ??= w;
+    _fillStart = math.min(_fillStart ?? double.infinity, w - 1200); // jump straight to the fade-out
   }
 
   @override
   void dispose() {
-    _c.dispose();
+    _ticker.dispose();
+    _w.dispose();
     super.dispose();
   }
 
@@ -81,43 +105,47 @@ class _IntroSplashState extends State<IntroSplash> with SingleTickerProviderStat
                 child: GestureDetector(
                   behavior: HitTestBehavior.opaque,
                   onTap: _skip,
-                  child: AnimatedBuilder(
-                    animation: _c,
-                    builder: (context, _) {
-                      final t = _c.value;
-                      final out = _seg(t, 0.8, 1.0);
-                      final fill = Curves.easeOut.transform(_seg(t, 0.40, 0.62));
-                      final rise = Curves.easeOutCubic.transform(_seg(t, 0.55, 0.72));
+                  child: ValueListenableBuilder<double>(
+                    valueListenable: _w,
+                    builder: (context, w, _) {
+                      final f = _fillStart; // null while the fill image is still loading: the outline stays complete
+                      final out = f == null ? 0.0 : _seg(w, f + 1200, f + 1800);
+                      final fill = f == null ? 0.0 : Curves.easeOut.transform(_seg(w, f, f + 660));
+                      final rise = f == null ? 0.0 : Curves.easeOutCubic.transform(_seg(w, f + 450, f + 960));
                       return Opacity(
                         opacity: 1 - out,
                         child: Container(
                           color: AppColors.bg,
                           alignment: Alignment.center,
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
+                          child: Stack(
                             children: [
-                              SizedBox(
-                                width: logoW,
-                                height: logoH,
-                                child: Stack(
-                                  fit: StackFit.expand,
-                                  children: [
-                                    CustomPaint(
-                                      painter: _LogoPainter(draw: t / 0.52, fill: fill),
-                                    ),
-                                    Opacity(
-                                      opacity: fill,
-                                      child: Image.asset('assets/images/logo.webp', fit: BoxFit.contain),
-                                    ),
-                                  ],
+                              // The logotype stays exactly at the center (web/index.html draws it there); the tagline goes below it.
+                              Center(
+                                child: SizedBox(
+                                  width: logoW,
+                                  height: logoH,
+                                  child: Stack(
+                                    fit: StackFit.expand,
+                                    children: [
+                                      CustomPaint(painter: _LogoPainter(drawMs: w, fill: fill)),
+                                      Opacity(
+                                        opacity: fill,
+                                        child: Image.asset('assets/images/logo.webp', fit: BoxFit.contain),
+                                      ),
+                                    ],
+                                  ),
                                 ),
                               ),
-                              SizedBox(height: context.mix(2.5)),
-                              Opacity(
-                                opacity: rise,
-                                child: Transform.translate(
-                                  offset: Offset(0, 14 * (1 - rise)),
-                                  child: Text(aL.profession, style: context.text.body, textAlign: TextAlign.center),
+                              Positioned(
+                                left: 0,
+                                right: 0,
+                                top: MediaQuery.sizeOf(context).height / 2 + logoH / 2 + context.mix(2.5),
+                                child: Opacity(
+                                  opacity: rise,
+                                  child: Transform.translate(
+                                    offset: Offset(0, 14 * (1 - rise)),
+                                    child: Text(aL.profession, style: context.text.body, textAlign: TextAlign.center),
+                                  ),
                                 ),
                               ),
                             ],
@@ -139,10 +167,10 @@ class _IntroSplashState extends State<IntroSplash> with SingleTickerProviderStat
 
 /// Draws the logotype outlines progressively (each contour starts a bit after the previous one).
 class _LogoPainter extends CustomPainter {
-  _LogoPainter({required this.draw, required this.fill});
+  _LogoPainter({required this.drawMs, required this.fill});
 
-  /// 0..1 progress of the whole drawing phase (it may exceed 1 once finished).
-  final double draw;
+  /// Page clock in ms (the contours start one after the other, see [_IntroSplashState]).
+  final double drawMs;
 
   /// 0..1 progress of the fill; the outline fades as the fill appears.
   final double fill;
@@ -175,8 +203,7 @@ class _LogoPainter extends CustomPainter {
 
     final n = _paths.length;
     for (var i = 0; i < n; i++) {
-      final start = i * 0.045;
-      final p = Curves.easeInOut.transform(((draw - start) / 0.42).clamp(0.0, 1.0));
+      final p = Curves.easeInOut.transform(((drawMs - i * _IntroSplashState._drawStep) / _IntroSplashState._drawSpan).clamp(0.0, 1.0));
       if (p <= 0) continue;
       final path = p >= 1 ? _paths[i] : _extract(_paths[i], _lengths[i] * p);
       canvas.drawPath(path, glow);
@@ -196,7 +223,7 @@ class _LogoPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_LogoPainter old) => old.draw != draw || old.fill != fill;
+  bool shouldRepaint(_LogoPainter old) => old.drawMs != drawMs || old.fill != fill;
 }
 
 // Hash: a1acd94f9aa84f55e775a45efebc9cc2: 6db3a0d37641ce96c2ccd86fd5c24af0 | bac953e88f6d79514b0b6fc42eb6f3b7: 43a6da8ce435f585b4e067c2b153bc99

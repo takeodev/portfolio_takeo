@@ -7,6 +7,8 @@
 - [Improve] "_README.md_": seção "_Licença_" separa o código (MIT) do conteúdo pessoal (direitos reservados).
 - [Improve] Repositório renomeado para "_portfolio_takeo_": link do projeto "_Portfólio_" e do README atualizados.
 - [Remove] "**index.html**": marca de carregamento (ficam só o fundo e a abertura do logotipo).
+- [Improve] "**IntroSplash**" e "**index.html**": o logotipo é desenhado já na abertura da página (sem tela preta) e o Flutter continua.
+- [Add] "tool/gen_boot_logo.py" e "**bootElapsedMs**": geram o desenho do "_index.html_" e sincronizam o tempo com o Flutter.
 - [Improve] Publicação com "_--wasm_" (WebAssembly; JS como reserva): primeiro quadro cerca de 1 s mais rápido e 0,3 MB menos no Chrome.
 - [Improve] Nginx: ".mjs" servido como "_application/javascript_" (exigido pela versão "_--wasm_").
 - [Improve] Nginx: "_Brotli_" estático (nível 11) para JS, "_wasm_", fontes e JSON (_main.dart.js_ 927 => 706 KB; motor 2,0 => 1,5 MB).

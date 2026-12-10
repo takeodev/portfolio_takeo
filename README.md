@@ -110,6 +110,7 @@ lib/
   widgets/    componentes reutilizáveis (botão, cards, linha do tempo, formulário...)
   l10n/       textos em português e inglês
 server/       endpoint PHP do formulário e instruções de publicação
+tool/         gerador do desenho do logotipo exibido enquanto o site carrega (`python tool/gen_boot_logo.py`)
 test/         testes de layout (390, 820 e 1440 px, claro e escuro) e do formulário
 web/          index.html, ícones e páginas da política de privacidade
 ```
