@@ -71,6 +71,6 @@ No bloco do site (`/etc/nginx/sites-available/takeodev`), só nele:
 - `expires`: fontes 30 dias, imagens e ícones 7 dias. JS, `wasm` e HTML não têm cache, para ninguém ficar com versão antiga.
 - Ao publicar, gere os `.br` **antes** de enviar (`pip install brotli`, comprimir `.js .mjs .wasm .json .svg .ttf .otf .css .html`
   maiores que 1 KB em `build/web`). Um `.br` velho ao lado de arquivo novo serviria conteúdo antigo.
-- Com a versão `--wasm`, o Nginx precisa servir `.mjs` como `application/javascript` (`types { application/javascript mjs; }`).
+- O site é publicado com `--wasm`: o Nginx precisa servir `.mjs` como `application/javascript` (`types { application/javascript mjs; }`).
 
 <!-- Hash: a1acd94f9aa84f55e775a45efebc9cc2: 6db3a0d37641ce96c2ccd86fd5c24af0 | bac953e88f6d79514b0b6fc42eb6f3b7: 43a6da8ce435f585b4e067c2b153bc99 -->

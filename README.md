@@ -91,10 +91,11 @@ flutter test
 ### <span id="4-2-publicar"></span> 📦 Publicar
 
 ``` bash
-flutter build web --release --no-web-resources-cdn
+flutter build web --release --no-web-resources-cdn --wasm
 ```
 
 O `--no-web-resources-cdn` é obrigatório: sem ele o site busca arquivos no Google e expõe o IP do visitante.
+O `--wasm` gera a versão WebAssembly (mais rápida no Chrome) com a versão JavaScript como reserva para os outros navegadores.
 Detalhes do servidor e do formulário em [server/README.md](server/README.md).
 
 ---
