@@ -6,6 +6,8 @@
 - [Add] "THIRD_PARTY_LICENSES.md": licenças de terceiros (Geist, Font Awesome Free, bandeiras, pacotes) e aviso de conteúdo pessoal.
 - [Improve] "_README.md_": seção "_Licença_" separa o código (MIT) do conteúdo pessoal (direitos reservados).
 - [Improve] Repositório renomeado para "_portfolio_takeo_": link do projeto "_Portfólio_" e do README atualizados.
+- [Improve] "**showToast**" (lib/widgets/toast.dart): aviso curto de cópia, no lugar do "~~_AnimatedToast_~~" com fila.
+- [Remove] "**showMessage**" (sem uso) de "lib/brain/functions.dart".
 - [Remove] "_assets/icons_" e 252 bandeiras sem uso ("_assets/flags_"), todas de terceiros e fora do site.
 
 ## 1.0.0+1
